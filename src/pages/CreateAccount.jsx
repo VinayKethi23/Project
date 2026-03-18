@@ -37,6 +37,7 @@ export default function CreateAccount() {
             <FloatingInput
                 label="Phone number"
                 name="phone"
+                type="tel"
                 value={form.phone}
                 onChange={handleChange}
                 required={true}
@@ -45,6 +46,7 @@ export default function CreateAccount() {
             <FloatingInput
                 label="Email address"
                 name="email"
+                type="email"
                 value={form.email}
                 onChange={handleChange}
                 required={true}
